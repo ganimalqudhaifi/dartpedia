@@ -9,6 +9,8 @@ A simple project created as the beginning of my Dart learning journey.
 ## What I Learned
 
 - How to create dart project
+- Accounted for nullability on the code
+- Defined and called functions
 
 ## How to Run
 
