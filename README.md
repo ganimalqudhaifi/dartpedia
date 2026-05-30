@@ -11,6 +11,9 @@ A simple project created as the beginning of my Dart learning journey.
 - How to create dart project
 - Accounted for nullability on the code
 - Defined and called functions
+- How to write asynchronous code
+- Install and use external package
+- Fetch live data from Wikipedia API
 
 ## How to Run
 
