@@ -14,6 +14,9 @@ A simple project created as the beginning of my Dart learning journey.
 - How to write asynchronous code
 - Install and use external package
 - Fetch live data from Wikipedia API
+- Create a reusable Dart package
+- Use exports to define a public API
+- Add local path dependencies
 
 ## How to Run
 
